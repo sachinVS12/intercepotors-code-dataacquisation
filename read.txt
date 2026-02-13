@@ -1,0 +1,7 @@
+// Step how to data recive
+
+Signal Generator (MQTT Binary)
+        ↓
+Bridge (MQTT → ZMQ, binary)
+        ↓
+Plotter (ZMQ Binary)
